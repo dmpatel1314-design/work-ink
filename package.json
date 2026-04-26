@@ -1,0 +1,26 @@
+{
+  "name": "workink-bypass-server",
+  "version": "1.0.0",
+  "description": "Server-side Work.ink link bypass API",
+  "main": "workink-bypass-server.js",
+  "scripts": {
+    "start": "node workink-bypass-server.js",
+    "dev": "nodemon workink-bypass-server.js"
+  },
+  "keywords": [
+    "workink",
+    "bypass",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "ws": "^8.14.2",
+    "jsdom": "^23.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
